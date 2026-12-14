@@ -3,11 +3,10 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- <em>Software Engineer passionate about building practical, scalable, and user-friendly digital products.</em>
-- <em>Independent Product Builder focused on turning ideas into real-world applications.</em>
-- <em>Full-stack developer working across frontend, backend, databases, APIs, and deployment.</em>
-- <em>Interested in software architecture, system design, AI-assisted development, and continuous learning.</em>
-- <em>Always learning, building, experimenting, and improving my engineering skills.</em>
+- I build modern, responsive, and user-friendly web applications.
+- I help businesses turn ideas into reliable digital solutions.
+- Experienced in full-stack web development, from frontend to backend.
+- Focused on quality, performance, and practical results.
 
 ## GitHub Stats & Trophies
 <p align="center">
